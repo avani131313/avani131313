@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Avani Tiwari 👋
 
-<!--
-**avani131313/avani131313** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Waterloo Software Engineering ’31 (entering 1B), focused on AI/ML and computer vision. I'm seeking a Spring 2027 co-op in Canada or the UAE.
 
-Here are some ideas to get you started:
+## Experience
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **ML intern at Park+** — worked on production automatic number-plate recognition (ANPR) and YOLO detectors. Scaled the training set from 46,141 to 454,685 images, with YOLO mAP@0.5 up to 0.990.
+
+## Hackathon projects
+
+- **ClinicQuick** — AI pre-visit intake platform; 1st runner-up in the PointClickCare Challenge at Hack the Valley 11.
+- **RateRace** — 1st place, $5,000, at Velocity × Stellar.
+
+## Skills
+
+Python · TypeScript · PyTorch · FastAPI · Next.js
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/avani-tiwari-uw)
