@@ -1,6 +1,6 @@
 # Hi, I'm Avani Tiwari 👋
 
-Waterloo Software Engineering ’31 (entering 1B), focused on AI/ML and computer vision. I'm seeking a Spring 2027 co-op in Canada or the UAE.
+Waterloo Software Engineering, focused on AI/ML and computer vision. I'm seeking a Spring 2027 co-op in Canada or the UAE.
 
 ## Experience
 
